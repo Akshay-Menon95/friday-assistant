@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+data/screenshots/
+*.mp3
+*.wav
+.vscode/
